@@ -22,7 +22,7 @@ Steps:
 
 - Scraper Output - As explained in Step #2, the Compiler uses the output from the scraper to get access to the mangled names of functions, classes, and fields. Theoretically, we could do this from the wrapper at runtime. However, doing as much as possible in the compile step is a big boost in startup time.
 
-- Analyzer - We use the Dart Analyzer library (along with a fork of the analysis library tweaked for our needs, check it out [here](https://www.github.com/mbullington/analysis). This lets us identify methods that are setters or getters (.info.json doesn't reliably provide that information). It also gives us a list of static fields, and any default values for functions.
+- Analyzer - We use the Dart Analyzer library (along with a fork of the analysis library tweaked for our needs, check it out [here](https://www.github.com/mbullington/analysis)). This lets us identify methods that are setters or getters (.info.json doesn't reliably provide that information). It also gives us a list of static fields, and any default values for functions.
 
 4. The compiled wrapper is patched into the dart2js output. 
 
