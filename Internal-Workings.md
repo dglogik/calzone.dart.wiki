@@ -2,13 +2,13 @@ This is a quick step-by-step guide on how calzone works internally. Thankfully, 
 
 Classes:
 
-Builder - High level abstraction for the calzone building process.
+- Builder - High level abstraction for the calzone building process.
 
-Compiler - Compiles a wrapper.js file using various sources.
+- Compiler - Compiles a wrapper.js file using various sources.
 
-Patcher - Patches JS code into the dart2js output, removes main method, removes dart2js typedef checking. If the target is for node.js, it also injects a custom node.js preamble.
+- Patcher - Patches JS code into the dart2js output, removes main method, removes dart2js typedef checking. If the target is for node.js, it also injects a custom node.js preamble.
 
-Scraper - A patched version of the dart2js output with a scraper file that prints to JSON.
+- Scraper - A patched version of the dart2js output with a scraper file that prints to JSON.
 
 Steps:
 
